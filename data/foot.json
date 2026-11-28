@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T22:32:10+00:00",
+ "maj": "2026-11-28T23:20:33+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -2689,31 +2689,41 @@
      "d": "2026-11-28T16:15:00Z",
      "dom": "Angers SCO",
      "ext": "RC Lens",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 5
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Le Mans",
      "ext": "Lille",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Nice",
      "ext": "Troyes",
-     "st": "pre"
+     "st": "post",
+     "sd": 4,
+     "se": 1
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Le Havre",
      "ext": "Strasbourg",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 3
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "PSG",
      "ext": "Lorient",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 0
     },
     {
      "d": "2026-11-29T14:00:00Z",
