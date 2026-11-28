@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T21:01:48+00:00",
+ "maj": "2026-11-28T21:42:11+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -685,25 +685,19 @@
      "d": "2026-11-28T15:00:00Z",
      "dom": "Leeds United",
      "ext": "Coventry City",
-     "st": "post",
-     "sd": 3,
-     "se": 0
+     "st": "pre"
     },
     {
      "d": "2026-11-28T15:00:00Z",
      "dom": "Man United",
      "ext": "Brentford",
-     "st": "post",
-     "sd": 0,
-     "se": 4
+     "st": "pre"
     },
     {
      "d": "2026-11-28T17:30:00Z",
      "dom": "Ipswich Town",
      "ext": "Aston Villa",
-     "st": "post",
-     "sd": 2,
-     "se": 2
+     "st": "pre"
     },
     {
      "d": "2026-11-29T12:00:00Z",
@@ -1254,8 +1248,8 @@
      "dom": "Real Madrid",
      "ext": "Alavés",
      "st": "in",
-     "sd": 0,
-     "se": 1
+     "sd": 1,
+     "se": 2
     },
     {
      "d": "2026-11-29T13:00:00Z",
@@ -1780,7 +1774,7 @@
      "dom": "Inter",
      "ext": "Genoa",
      "st": "in",
-     "sd": 3,
+     "sd": 4,
      "se": 0
     },
     {
@@ -2698,15 +2692,15 @@
      "dom": "Le Mans",
      "ext": "Lille",
      "st": "in",
-     "sd": 1,
-     "se": 0
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Nice",
      "ext": "Troyes",
      "st": "in",
-     "sd": 2,
+     "sd": 4,
      "se": 1
     },
     {
@@ -2715,14 +2709,14 @@
      "ext": "Strasbourg",
      "st": "in",
      "sd": 0,
-     "se": 1
+     "se": 2
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "PSG",
      "ext": "Lorient",
      "st": "in",
-     "sd": 1,
+     "sd": 2,
      "se": 0
     },
     {
@@ -2981,20 +2975,20 @@
     },
     {
      "r": 15,
-     "eq": "Troyes",
-     "j": 12,
-     "g": 3,
-     "n": 2,
-     "p": 7,
-     "pts": 11
-    },
-    {
-     "r": 16,
      "eq": "Auxerre",
      "j": 11,
      "g": 3,
      "n": 2,
      "p": 6,
+     "pts": 11
+    },
+    {
+     "r": 16,
+     "eq": "Troyes",
+     "j": 12,
+     "g": 3,
+     "n": 2,
+     "p": 7,
      "pts": 11
     },
     {
