@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T21:42:11+00:00",
+ "maj": "2026-11-28T22:32:10+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -685,19 +685,25 @@
      "d": "2026-11-28T15:00:00Z",
      "dom": "Leeds United",
      "ext": "Coventry City",
-     "st": "pre"
+     "st": "post",
+     "sd": 3,
+     "se": 0
     },
     {
      "d": "2026-11-28T15:00:00Z",
      "dom": "Man United",
      "ext": "Brentford",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 4
     },
     {
      "d": "2026-11-28T17:30:00Z",
      "dom": "Ipswich Town",
      "ext": "Aston Villa",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 2
     },
     {
      "d": "2026-11-29T12:00:00Z",
@@ -1247,7 +1253,7 @@
      "d": "2026-11-28T20:00:00Z",
      "dom": "Real Madrid",
      "ext": "Alavés",
-     "st": "in",
+     "st": "post",
      "sd": 1,
      "se": 2
     },
@@ -1773,7 +1779,7 @@
      "d": "2026-11-28T19:45:00Z",
      "dom": "Inter",
      "ext": "Genoa",
-     "st": "in",
+     "st": "post",
      "sd": 4,
      "se": 0
     },
@@ -2683,41 +2689,31 @@
      "d": "2026-11-28T16:15:00Z",
      "dom": "Angers SCO",
      "ext": "RC Lens",
-     "st": "post",
-     "sd": 2,
-     "se": 5
+     "st": "pre"
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Le Mans",
      "ext": "Lille",
-     "st": "in",
-     "sd": 2,
-     "se": 1
+     "st": "pre"
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Nice",
      "ext": "Troyes",
-     "st": "in",
-     "sd": 4,
-     "se": 1
+     "st": "pre"
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "Le Havre",
      "ext": "Strasbourg",
-     "st": "in",
-     "sd": 0,
-     "se": 2
+     "st": "pre"
     },
     {
      "d": "2026-11-28T19:45:00Z",
      "dom": "PSG",
      "ext": "Lorient",
-     "st": "in",
-     "sd": 2,
-     "se": 0
+     "st": "pre"
     },
     {
      "d": "2026-11-29T14:00:00Z",
