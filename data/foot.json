@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T04:55:53+00:00",
+ "maj": "2026-11-29T05:48:14+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -1253,25 +1253,33 @@
      "d": "2026-11-28T13:00:00Z",
      "dom": "Real Betis",
      "ext": "Rayo Vallecano",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 1
     },
     {
      "d": "2026-11-28T15:15:00Z",
      "dom": "Málaga",
      "ext": "Athletic",
-     "st": "pre"
+     "st": "post",
+     "sd": 3,
+     "se": 4
     },
     {
      "d": "2026-11-28T17:30:00Z",
      "dom": "Elche",
      "ext": "Atleti",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 3
     },
     {
      "d": "2026-11-28T20:00:00Z",
      "dom": "Real Madrid",
      "ext": "Alavés",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 2
     },
     {
      "d": "2026-11-29T13:00:00Z",
