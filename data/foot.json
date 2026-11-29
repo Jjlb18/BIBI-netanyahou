@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T12:54:03+00:00",
+ "maj": "2026-11-29T13:57:56+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -1255,31 +1255,41 @@
      "d": "2026-11-28T13:00:00Z",
      "dom": "Real Betis",
      "ext": "Rayo Vallecano",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 1
     },
     {
      "d": "2026-11-28T15:15:00Z",
      "dom": "Málaga",
      "ext": "Athletic",
-     "st": "pre"
+     "st": "post",
+     "sd": 3,
+     "se": 4
     },
     {
      "d": "2026-11-28T17:30:00Z",
      "dom": "Elche",
      "ext": "Atleti",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 3
     },
     {
      "d": "2026-11-28T20:00:00Z",
      "dom": "Real Madrid",
      "ext": "Alavés",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 2
     },
     {
      "d": "2026-11-29T13:00:00Z",
      "dom": "Valencia",
      "ext": "Osasuna",
-     "st": "pre"
+     "st": "in",
+     "sd": 0,
+     "se": 0
     },
     {
      "d": "2026-11-29T15:15:00Z",
@@ -1588,6 +1598,15 @@
     },
     {
      "r": 10,
+     "eq": "Osasuna",
+     "j": 14,
+     "g": 4,
+     "n": 4,
+     "p": 6,
+     "pts": 16
+    },
+    {
+     "r": 11,
      "eq": "Villarreal",
      "j": 13,
      "g": 4,
@@ -1596,7 +1615,7 @@
      "pts": 15
     },
     {
-     "r": 11,
+     "r": 12,
      "eq": "Espanyol",
      "j": 13,
      "g": 4,
@@ -1605,7 +1624,7 @@
      "pts": 15
     },
     {
-     "r": 12,
+     "r": 13,
      "eq": "Deportivo",
      "j": 13,
      "g": 3,
@@ -1614,17 +1633,8 @@
      "pts": 15
     },
     {
-     "r": 13,
-     "eq": "Rayo Vallecano",
-     "j": 13,
-     "g": 4,
-     "n": 3,
-     "p": 6,
-     "pts": 15
-    },
-    {
      "r": 14,
-     "eq": "Osasuna",
+     "eq": "Rayo Vallecano",
      "j": 13,
      "g": 4,
      "n": 3,
@@ -1642,20 +1652,20 @@
     },
     {
      "r": 16,
+     "eq": "Valencia",
+     "j": 14,
+     "g": 3,
+     "n": 4,
+     "p": 7,
+     "pts": 13
+    },
+    {
+     "r": 17,
      "eq": "Levante",
      "j": 14,
      "g": 2,
      "n": 6,
      "p": 6,
-     "pts": 12
-    },
-    {
-     "r": 17,
-     "eq": "Valencia",
-     "j": 13,
-     "g": 3,
-     "n": 3,
-     "p": 7,
      "pts": 12
     },
     {
@@ -1805,7 +1815,7 @@
      "d": "2026-11-29T11:30:00Z",
      "dom": "Udinese",
      "ext": "Fiorentina",
-     "st": "in",
+     "st": "post",
      "sd": 1,
      "se": 0
     },
