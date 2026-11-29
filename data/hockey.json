@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T23:20:34+00:00",
+ "maj": "2026-11-29T00:01:47+00:00",
  "recents": [
   {
    "id": 2026020416,
@@ -15,19 +15,19 @@
     "nom": "Tampa Bay Lightning",
     "abrev": "TBL",
     "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-    "score": 0
+    "score": 1
    },
    "fin": ""
   },
   {
    "id": 2026020415,
    "date": "2026-11-28T21:00:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Vegas Golden Knights",
     "abrev": "VGK",
     "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "score": 3
+    "score": 6
    },
    "ext": {
     "nom": "Montréal Canadiens",
@@ -422,6 +422,20 @@
    "bc": 78
   },
   {
+   "nom": "Golden Knights de Vegas",
+   "abrev": "VGK",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+   "conf": "Western",
+   "div": "Pacific",
+   "mj": 28,
+   "v": 16,
+   "d": 7,
+   "dp": 5,
+   "pts": 37,
+   "bp": 97,
+   "bc": 84
+  },
+  {
    "nom": "Devils du New Jersey",
    "abrev": "NJD",
    "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
@@ -434,20 +448,6 @@
    "pts": 36,
    "bp": 99,
    "bc": 80
-  },
-  {
-   "nom": "Golden Knights de Vegas",
-   "abrev": "VGK",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-   "conf": "Western",
-   "div": "Pacific",
-   "mj": 27,
-   "v": 15,
-   "d": 7,
-   "dp": 5,
-   "pts": 35,
-   "bp": 91,
-   "bc": 82
   },
   {
    "nom": "Avalanche du Colorado",
@@ -520,20 +520,6 @@
    "bc": 64
   },
   {
-   "nom": "Canadiens de Montréal",
-   "abrev": "MTL",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-   "conf": "Eastern",
-   "div": "Atlantic",
-   "mj": 26,
-   "v": 14,
-   "d": 8,
-   "dp": 4,
-   "pts": 32,
-   "bp": 78,
-   "bc": 79
-  },
-  {
    "nom": "Jets de Winnipeg",
    "abrev": "WPG",
    "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
@@ -546,6 +532,20 @@
    "pts": 32,
    "bp": 86,
    "bc": 87
+  },
+  {
+   "nom": "Canadiens de Montréal",
+   "abrev": "MTL",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+   "conf": "Eastern",
+   "div": "Atlantic",
+   "mj": 27,
+   "v": 14,
+   "d": 9,
+   "dp": 4,
+   "pts": 32,
+   "bp": 80,
+   "bc": 85
   },
   {
    "nom": "Bruins de Boston",
