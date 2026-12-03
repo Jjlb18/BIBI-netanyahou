@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T14:09:23+00:00",
+ "maj": "2026-12-03T16:39:12+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -594,22 +594,6 @@
   "eng": {
    "matchs": [
     {
-     "d": "2026-11-22T14:00:00Z",
-     "dom": "Hull City",
-     "ext": "Brighton Hove",
-     "st": "post",
-     "sd": 2,
-     "se": 0
-    },
-    {
-     "d": "2026-11-22T16:30:00Z",
-     "dom": "Liverpool",
-     "ext": "Man United",
-     "st": "post",
-     "sd": 4,
-     "se": 0
-    },
-    {
      "d": "2026-11-23T20:00:00Z",
      "dom": "Brentford",
      "ext": "Everton",
@@ -709,49 +693,65 @@
      "d": "2026-12-02T19:30:00Z",
      "dom": "Liverpool",
      "ext": "Sunderland",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-02T19:30:00Z",
      "dom": "Hull City",
      "ext": "Nottingham",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 1
     },
     {
      "d": "2026-12-02T19:30:00Z",
      "dom": "Chelsea",
      "ext": "Crystal Palace",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-02T19:30:00Z",
      "dom": "Man City",
      "ext": "Leeds United",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 0
     },
     {
      "d": "2026-12-02T20:15:00Z",
      "dom": "Aston Villa",
      "ext": "Everton",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-02T20:15:00Z",
      "dom": "Brentford",
      "ext": "Arsenal",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 1
     },
     {
      "d": "2026-12-02T20:15:00Z",
      "dom": "Newcastle",
      "ext": "Man United",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-02T20:15:00Z",
      "dom": "Bournemouth",
      "ext": "Brighton Hove",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 0
     },
     {
      "d": "2026-12-03T20:00:00Z",
@@ -944,68 +944,95 @@
     {
      "r": 1,
      "eq": "Arsenal",
-     "j": 12,
+     "j": 13,
      "g": 9,
-     "n": 2,
+     "n": 3,
      "p": 1,
-     "pts": 29
+     "pts": 30
     },
     {
      "r": 2,
      "eq": "Man City",
-     "j": 12,
-     "g": 7,
+     "j": 13,
+     "g": 8,
      "n": 2,
      "p": 3,
-     "pts": 23
+     "pts": 26
     },
     {
      "r": 3,
-     "eq": "Brighton Hove",
-     "j": 12,
+     "eq": "Liverpool",
+     "j": 13,
      "g": 7,
-     "n": 1,
-     "p": 4,
-     "pts": 22
+     "n": 4,
+     "p": 2,
+     "pts": 25
     },
     {
      "r": 4,
-     "eq": "Liverpool",
-     "j": 12,
-     "g": 6,
-     "n": 4,
-     "p": 2,
-     "pts": 22
+     "eq": "Brighton Hove",
+     "j": 13,
+     "g": 7,
+     "n": 2,
+     "p": 4,
+     "pts": 23
     },
     {
      "r": 5,
      "eq": "Bournemouth",
-     "j": 12,
+     "j": 13,
      "g": 6,
-     "n": 3,
+     "n": 4,
      "p": 3,
-     "pts": 21
+     "pts": 22
     },
     {
      "r": 6,
      "eq": "Brentford",
-     "j": 12,
+     "j": 13,
      "g": 5,
-     "n": 5,
+     "n": 6,
      "p": 2,
-     "pts": 20
+     "pts": 21
     },
     {
      "r": 7,
      "eq": "Leeds United",
-     "j": 12,
+     "j": 13,
      "g": 5,
      "n": 5,
-     "p": 2,
+     "p": 3,
      "pts": 20
     },
     {
      "r": 8,
+     "eq": "Chelsea",
+     "j": 13,
+     "g": 6,
+     "n": 1,
+     "p": 6,
+     "pts": 19
+    },
+    {
+     "r": 9,
+     "eq": "Newcastle",
+     "j": 13,
+     "g": 5,
+     "n": 4,
+     "p": 4,
+     "pts": 19
+    },
+    {
+     "r": 10,
+     "eq": "Hull City",
+     "j": 13,
+     "g": 4,
+     "n": 6,
+     "p": 3,
+     "pts": 18
+    },
+    {
+     "r": 11,
      "eq": "Tottenham",
      "j": 12,
      "g": 5,
@@ -1014,49 +1041,22 @@
      "pts": 18
     },
     {
-     "r": 9,
-     "eq": "Hull City",
-     "j": 12,
-     "g": 4,
-     "n": 5,
-     "p": 3,
-     "pts": 17
-    },
-    {
-     "r": 10,
-     "eq": "Everton",
-     "j": 12,
-     "g": 4,
-     "n": 5,
-     "p": 3,
-     "pts": 17
-    },
-    {
-     "r": 11,
-     "eq": "Chelsea",
-     "j": 12,
-     "g": 5,
-     "n": 1,
-     "p": 6,
-     "pts": 16
-    },
-    {
      "r": 12,
-     "eq": "Newcastle",
-     "j": 12,
+     "eq": "Aston Villa",
+     "j": 13,
      "g": 4,
-     "n": 4,
-     "p": 4,
-     "pts": 16
+     "n": 6,
+     "p": 3,
+     "pts": 18
     },
     {
      "r": 13,
-     "eq": "Aston Villa",
-     "j": 12,
-     "g": 3,
-     "n": 6,
-     "p": 3,
-     "pts": 15
+     "eq": "Everton",
+     "j": 13,
+     "g": 4,
+     "n": 5,
+     "p": 4,
+     "pts": 17
     },
     {
      "r": 14,
@@ -1070,11 +1070,11 @@
     {
      "r": 15,
      "eq": "Nottingham",
-     "j": 12,
+     "j": 13,
      "g": 3,
-     "n": 3,
+     "n": 4,
      "p": 6,
-     "pts": 12
+     "pts": 13
     },
     {
      "r": 16,
@@ -1097,66 +1097,34 @@
     {
      "r": 18,
      "eq": "Sunderland",
-     "j": 12,
+     "j": 13,
      "g": 2,
      "n": 3,
-     "p": 7,
+     "p": 8,
      "pts": 9
     },
     {
      "r": 19,
      "eq": "Man United",
-     "j": 12,
+     "j": 13,
      "g": 1,
      "n": 5,
-     "p": 6,
+     "p": 7,
      "pts": 8
     },
     {
      "r": 20,
      "eq": "Crystal Palace",
-     "j": 12,
+     "j": 13,
      "g": 2,
      "n": 1,
-     "p": 9,
+     "p": 10,
      "pts": 7
     }
    ]
   },
   "esp": {
    "matchs": [
-    {
-     "d": "2026-11-22T13:00:00Z",
-     "dom": "Barça",
-     "ext": "Villarreal",
-     "st": "post",
-     "sd": 3,
-     "se": 2
-    },
-    {
-     "d": "2026-11-22T15:15:00Z",
-     "dom": "Santander",
-     "ext": "Real Sociedad",
-     "st": "post",
-     "sd": 3,
-     "se": 2
-    },
-    {
-     "d": "2026-11-22T17:30:00Z",
-     "dom": "Osasuna",
-     "ext": "Málaga",
-     "st": "post",
-     "sd": 1,
-     "se": 0
-    },
-    {
-     "d": "2026-11-22T20:00:00Z",
-     "dom": "Getafe",
-     "ext": "Atleti",
-     "st": "post",
-     "sd": 0,
-     "se": 3
-    },
     {
      "d": "2026-11-23T20:00:00Z",
      "dom": "Levante",
@@ -1249,13 +1217,17 @@
      "d": "2026-12-02T18:00:00Z",
      "dom": "Real Sociedad",
      "ext": "Real Madrid",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 4
     },
     {
      "d": "2026-12-02T20:30:00Z",
      "dom": "Barça",
      "ext": "Atleti",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-04T20:00:00Z",
@@ -1448,29 +1420,29 @@
     {
      "r": 1,
      "eq": "Barça",
-     "j": 14,
-     "g": 13,
+     "j": 15,
+     "g": 14,
      "n": 0,
      "p": 1,
-     "pts": 39
+     "pts": 42
     },
     {
      "r": 2,
-     "eq": "Atleti",
-     "j": 14,
-     "g": 11,
-     "n": 1,
-     "p": 2,
-     "pts": 34
+     "eq": "Real Madrid",
+     "j": 15,
+     "g": 12,
+     "n": 0,
+     "p": 3,
+     "pts": 36
     },
     {
      "r": 3,
-     "eq": "Real Madrid",
-     "j": 14,
+     "eq": "Atleti",
+     "j": 15,
      "g": 11,
-     "n": 0,
+     "n": 1,
      "p": 3,
-     "pts": 33
+     "pts": 34
     },
     {
      "r": 4,
@@ -1493,10 +1465,10 @@
     {
      "r": 6,
      "eq": "Real Sociedad",
-     "j": 14,
+     "j": 15,
      "g": 7,
      "n": 1,
-     "p": 6,
+     "p": 7,
      "pts": 22
     },
     {
@@ -1629,46 +1601,6 @@
   },
   "ita": {
    "matchs": [
-    {
-     "d": "2026-11-22T11:30:00Z",
-     "dom": "Juventus",
-     "ext": "Venezia FC",
-     "st": "post",
-     "sd": 4,
-     "se": 0
-    },
-    {
-     "d": "2026-11-22T14:00:00Z",
-     "dom": "Bologna",
-     "ext": "Udinese",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
-     "d": "2026-11-22T14:00:00Z",
-     "dom": "Sassuolo",
-     "ext": "Genoa",
-     "st": "post",
-     "sd": 0,
-     "se": 2
-    },
-    {
-     "d": "2026-11-22T17:00:00Z",
-     "dom": "Milan",
-     "ext": "Frosinone",
-     "st": "post",
-     "sd": 5,
-     "se": 1
-    },
-    {
-     "d": "2026-11-22T19:45:00Z",
-     "dom": "Atalanta",
-     "ext": "Inter",
-     "st": "post",
-     "sd": 4,
-     "se": 4
-    },
     {
      "d": "2026-11-23T19:45:00Z",
      "dom": "Monza",
@@ -2124,22 +2056,6 @@
   "ger": {
    "matchs": [
     {
-     "d": "2026-11-22T14:30:00Z",
-     "dom": "Augsburg",
-     "ext": "Mainz",
-     "st": "post",
-     "sd": 3,
-     "se": 1
-    },
-    {
-     "d": "2026-11-22T16:30:00Z",
-     "dom": "Bremen",
-     "ext": "HSV",
-     "st": "post",
-     "sd": 4,
-     "se": 0
-    },
-    {
      "d": "2026-11-27T19:30:00Z",
      "dom": "Bremen",
      "ext": "M'gladbach",
@@ -2541,30 +2457,6 @@
   },
   "fra": {
    "matchs": [
-    {
-     "d": "2026-11-22T14:00:00Z",
-     "dom": "Paris FC",
-     "ext": "Angers SCO",
-     "st": "post",
-     "sd": 4,
-     "se": 0
-    },
-    {
-     "d": "2026-11-22T16:15:00Z",
-     "dom": "Lorient",
-     "ext": "Stade Rennais",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
-     "d": "2026-11-22T19:45:00Z",
-     "dom": "Marseille",
-     "ext": "Le Mans",
-     "st": "post",
-     "sd": 2,
-     "se": 3
-    },
     {
      "d": "2026-11-27T19:45:00Z",
      "dom": "Brest",
