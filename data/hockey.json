@@ -1,33 +1,33 @@
 {
- "maj": "2026-12-07T02:53:19+00:00",
+ "maj": "2026-12-07T12:24:32+00:00",
  "recents": [
   {
    "id": 2026020481,
    "date": "2026-12-07T01:00:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Seattle Kraken",
     "abrev": "SEA",
     "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-    "score": 3
+    "score": 5
    },
    "ext": {
     "nom": "Buffalo Sabres",
     "abrev": "BUF",
     "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-    "score": 0
+    "score": 3
    },
    "fin": ""
   },
   {
    "id": 2026020480,
    "date": "2026-12-07T01:00:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Anaheim Ducks",
     "abrev": "ANA",
     "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "score": 1
+    "score": 4
    },
    "ext": {
     "nom": "Winnipeg Jets",
@@ -595,13 +595,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
    "conf": "Western",
    "div": "Central",
-   "mj": 31,
+   "mj": 32,
    "v": 14,
-   "d": 12,
+   "d": 13,
    "dp": 5,
    "pts": 33,
-   "bp": 96,
-   "bc": 101
+   "bp": 99,
+   "bc": 105
   },
   {
    "nom": "Rangers de New York",
@@ -623,13 +623,41 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
    "conf": "Eastern",
    "div": "Atlantic",
-   "mj": 29,
+   "mj": 30,
    "v": 13,
-   "d": 11,
+   "d": 12,
    "dp": 5,
    "pts": 31,
-   "bp": 93,
-   "bc": 97
+   "bp": 96,
+   "bc": 102
+  },
+  {
+   "nom": "Kraken de Seattle",
+   "abrev": "SEA",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+   "conf": "Western",
+   "div": "Pacific",
+   "mj": 28,
+   "v": 14,
+   "d": 12,
+   "dp": 2,
+   "pts": 30,
+   "bp": 92,
+   "bc": 98
+  },
+  {
+   "nom": "Ducks d'Anaheim",
+   "abrev": "ANA",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+   "conf": "Western",
+   "div": "Pacific",
+   "mj": 31,
+   "v": 14,
+   "d": 15,
+   "dp": 2,
+   "pts": 30,
+   "bp": 118,
+   "bc": 117
   },
   {
    "nom": "Sharks de San Jose",
@@ -658,34 +686,6 @@
    "pts": 28,
    "bp": 100,
    "bc": 97
-  },
-  {
-   "nom": "Kraken de Seattle",
-   "abrev": "SEA",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-   "conf": "Western",
-   "div": "Pacific",
-   "mj": 27,
-   "v": 13,
-   "d": 12,
-   "dp": 2,
-   "pts": 28,
-   "bp": 87,
-   "bc": 95
-  },
-  {
-   "nom": "Ducks d'Anaheim",
-   "abrev": "ANA",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-   "conf": "Western",
-   "div": "Pacific",
-   "mj": 30,
-   "v": 13,
-   "d": 15,
-   "dp": 2,
-   "pts": 28,
-   "bp": 114,
-   "bc": 114
   },
   {
    "nom": "Maple Leafs de Toronto",
