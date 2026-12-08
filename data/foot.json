@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T02:53:19+00:00",
+ "maj": "2026-12-08T02:32:53+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -450,14 +450,6 @@
   "eng": {
    "matchs": [
     {
-     "d": "2026-11-27T20:00:00Z",
-     "dom": "Nottingham",
-     "ext": "Chelsea",
-     "st": "post",
-     "sd": 3,
-     "se": 2
-    },
-    {
      "d": "2026-11-28T15:00:00Z",
      "dom": "Leeds United",
      "ext": "Coventry City",
@@ -868,6 +860,24 @@
      "dom": "Crystal Palace",
      "ext": "Arsenal",
      "st": "pre"
+    },
+    {
+     "d": "2026-12-29T19:30:00Z",
+     "dom": "Hull City",
+     "ext": "Leeds United",
+     "st": "pre"
+    },
+    {
+     "d": "2026-12-29T19:30:00Z",
+     "dom": "Tottenham",
+     "ext": "Brighton Hove",
+     "st": "pre"
+    },
+    {
+     "d": "2026-12-29T20:15:00Z",
+     "dom": "Everton",
+     "ext": "Man City",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -1056,14 +1066,6 @@
   "esp": {
    "matchs": [
     {
-     "d": "2026-11-27T20:00:00Z",
-     "dom": "Levante",
-     "ext": "Santander",
-     "st": "post",
-     "sd": 1,
-     "se": 3
-    },
-    {
      "d": "2026-11-28T13:00:00Z",
      "dom": "Real Betis",
      "ext": "Rayo Vallecano",
@@ -1227,7 +1229,9 @@
      "d": "2026-12-07T20:00:00Z",
      "dom": "Sevilla FC",
      "ext": "Málaga",
-     "st": "pre"
+     "st": "post",
+     "sd": 6,
+     "se": 1
     },
     {
      "d": "2026-12-09T19:00:00Z",
@@ -1396,11 +1400,11 @@
     {
      "r": 5,
      "eq": "Sevilla FC",
-     "j": 14,
-     "g": 6,
+     "j": 15,
+     "g": 7,
      "n": 4,
      "p": 4,
-     "pts": 22
+     "pts": 25
     },
     {
      "r": 6,
@@ -1531,24 +1535,16 @@
     {
      "r": 20,
      "eq": "Málaga",
-     "j": 14,
+     "j": 15,
      "g": 0,
      "n": 5,
-     "p": 9,
+     "p": 10,
      "pts": 5
     }
    ]
   },
   "ita": {
    "matchs": [
-    {
-     "d": "2026-11-27T19:45:00Z",
-     "dom": "Venezia FC",
-     "ext": "Bologna",
-     "st": "post",
-     "sd": 0,
-     "se": 0
-    },
     {
      "d": "2026-11-28T14:00:00Z",
      "dom": "Frosinone",
@@ -1689,13 +1685,17 @@
      "d": "2026-12-07T17:30:00Z",
      "dom": "Venezia FC",
      "ext": "Sassuolo",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-07T19:45:00Z",
      "dom": "Fiorentina",
      "ext": "Cagliari",
-     "st": "pre"
+     "st": "post",
+     "sd": 3,
+     "se": 1
     },
     {
      "d": "2026-12-11T19:45:00Z",
@@ -1921,10 +1921,10 @@
     {
      "r": 12,
      "eq": "Cagliari",
-     "j": 13,
+     "j": 14,
      "g": 5,
      "n": 1,
-     "p": 7,
+     "p": 8,
      "pts": 16
     },
     {
@@ -1957,24 +1957,24 @@
     {
      "r": 16,
      "eq": "Fiorentina",
-     "j": 13,
-     "g": 2,
+     "j": 14,
+     "g": 3,
      "n": 3,
      "p": 8,
-     "pts": 9
+     "pts": 12
     },
     {
      "r": 17,
-     "eq": "Sassuolo",
-     "j": 13,
-     "g": 2,
-     "n": 3,
-     "p": 8,
-     "pts": 9
+     "eq": "Venezia FC",
+     "j": 14,
+     "g": 3,
+     "n": 1,
+     "p": 10,
+     "pts": 10
     },
     {
      "r": 18,
-     "eq": "Udinese",
+     "eq": "Sassuolo",
      "j": 14,
      "g": 2,
      "n": 3,
@@ -1983,34 +1983,26 @@
     },
     {
      "r": 19,
+     "eq": "Udinese",
+     "j": 14,
+     "g": 2,
+     "n": 3,
+     "p": 9,
+     "pts": 9
+    },
+    {
+     "r": 20,
      "eq": "Parma",
      "j": 14,
      "g": 2,
      "n": 2,
      "p": 10,
      "pts": 8
-    },
-    {
-     "r": 20,
-     "eq": "Venezia FC",
-     "j": 13,
-     "g": 2,
-     "n": 1,
-     "p": 10,
-     "pts": 7
     }
    ]
   },
   "ger": {
    "matchs": [
-    {
-     "d": "2026-11-27T19:30:00Z",
-     "dom": "Bremen",
-     "ext": "M'gladbach",
-     "st": "post",
-     "sd": 3,
-     "se": 3
-    },
     {
      "d": "2026-11-28T14:30:00Z",
      "dom": "1. FC Köln",
@@ -2423,14 +2415,6 @@
   },
   "fra": {
    "matchs": [
-    {
-     "d": "2026-11-27T19:45:00Z",
-     "dom": "Brest",
-     "ext": "Paris FC",
-     "st": "post",
-     "sd": 1,
-     "se": 0
-    },
     {
      "d": "2026-11-28T16:15:00Z",
      "dom": "Angers SCO",
