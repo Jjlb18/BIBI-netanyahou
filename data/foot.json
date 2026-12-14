@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T22:12:00+00:00",
+ "maj": "2026-12-14T10:01:36+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -486,14 +486,6 @@
   "eng": {
    "matchs": [
     {
-     "d": "2026-12-03T20:00:00Z",
-     "dom": "Tottenham",
-     "ext": "Fulham",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
      "d": "2026-12-05T12:30:00Z",
      "dom": "Chelsea",
      "ext": "Liverpool",
@@ -609,31 +601,41 @@
      "d": "2026-12-13T14:00:00Z",
      "dom": "Sunderland",
      "ext": "Nottingham",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 2
     },
     {
      "d": "2026-12-13T14:00:00Z",
      "dom": "Brighton Hove",
      "ext": "Everton",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-13T14:00:00Z",
      "dom": "Arsenal",
      "ext": "Bournemouth",
-     "st": "pre"
+     "st": "post",
+     "sd": 4,
+     "se": 1
     },
     {
      "d": "2026-12-13T16:30:00Z",
      "dom": "Coventry City",
      "ext": "Aston Villa",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 6
     },
     {
      "d": "2026-12-13T19:00:00Z",
      "dom": "Crystal Palace",
      "ext": "Man United",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-14T20:00:00Z",
@@ -1345,6 +1347,12 @@
      "d": "2027-01-03T20:00:00Z",
      "dom": "Celta",
      "ext": "Deportivo",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-04T20:00:00Z",
+     "dom": "Real Betis",
+     "ext": "Alavés",
      "st": "pre"
     }
    ],
