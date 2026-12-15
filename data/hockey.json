@@ -1,6 +1,96 @@
 {
- "maj": "2026-12-14T10:01:36+00:00",
+ "maj": "2026-12-15T07:27:10+00:00",
  "recents": [
+  {
+   "id": 2026020535,
+   "date": "2026-12-15T03:00:00Z",
+   "etat": "post",
+   "dom": {
+    "nom": "San Jose Sharks",
+    "abrev": "SJS",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "score": 5
+   },
+   "ext": {
+    "nom": "Vancouver Canucks",
+    "abrev": "VAN",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "score": 2
+   },
+   "fin": ""
+  },
+  {
+   "id": 2026020534,
+   "date": "2026-12-15T02:00:00Z",
+   "etat": "post",
+   "dom": {
+    "nom": "Colorado Avalanche",
+    "abrev": "COL",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+    "score": 2
+   },
+   "ext": {
+    "nom": "Utah Mammoth",
+    "abrev": "UTA",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "score": 3
+   },
+   "fin": "OT"
+  },
+  {
+   "id": 2026020533,
+   "date": "2026-12-15T00:30:00Z",
+   "etat": "post",
+   "dom": {
+    "nom": "Montréal Canadiens",
+    "abrev": "MTL",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+    "score": 4
+   },
+   "ext": {
+    "nom": "Edmonton Oilers",
+    "abrev": "EDM",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "score": 1
+   },
+   "fin": ""
+  },
+  {
+   "id": 2026020532,
+   "date": "2026-12-15T00:00:00Z",
+   "etat": "post",
+   "dom": {
+    "nom": "Philadelphie Flyers",
+    "abrev": "PHI",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "score": 4
+   },
+   "ext": {
+    "nom": "Floride Panthers",
+    "abrev": "FLA",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+    "score": 3
+   },
+   "fin": "SO"
+  },
+  {
+   "id": 2026020531,
+   "date": "2026-12-14T19:00:00Z",
+   "etat": "post",
+   "dom": {
+    "nom": "Ottawa Sénateurs",
+    "abrev": "OTT",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+    "score": 3
+   },
+   "ext": {
+    "nom": "Buffalo Sabres",
+    "abrev": "BUF",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+    "score": 4
+   },
+   "fin": "OT"
+  },
   {
    "id": 2026020530,
    "date": "2026-12-14T01:00:00Z",
@@ -90,189 +180,9 @@
     "score": 3
    },
    "fin": "OT"
-  },
-  {
-   "id": 2026020525,
-   "date": "2026-12-13T03:00:00Z",
-   "etat": "post",
-   "dom": {
-    "nom": "Los Angeles Kings",
-    "abrev": "LAK",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-    "score": 2
-   },
-   "ext": {
-    "nom": "Vancouver Canucks",
-    "abrev": "VAN",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "score": 3
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020524,
-   "date": "2026-12-13T02:00:00Z",
-   "etat": "post",
-   "dom": {
-    "nom": "Colorado Avalanche",
-    "abrev": "COL",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-    "score": 0
-   },
-   "ext": {
-    "nom": "Washington Capitals",
-    "abrev": "WSH",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-    "score": 2
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020523,
-   "date": "2026-12-13T01:00:00Z",
-   "etat": "post",
-   "dom": {
-    "nom": "Dallas Stars",
-    "abrev": "DAL",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-    "score": 8
-   },
-   "ext": {
-    "nom": "St. Louis Blues",
-    "abrev": "STL",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-    "score": 4
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020522,
-   "date": "2026-12-13T00:00:00Z",
-   "etat": "post",
-   "dom": {
-    "nom": "Chicago Blackhawks",
-    "abrev": "CHI",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-    "score": 1
-   },
-   "ext": {
-    "nom": "Utah Mammoth",
-    "abrev": "UTA",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-    "score": 7
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020521,
-   "date": "2026-12-13T00:00:00Z",
-   "etat": "post",
-   "dom": {
-    "nom": "Detroit Red Wings",
-    "abrev": "DET",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-    "score": 4
-   },
-   "ext": {
-    "nom": "Floride Panthers",
-    "abrev": "FLA",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-    "score": 5
-   },
-   "fin": "SO"
   }
  ],
  "avenir": [
-  {
-   "id": 2026020531,
-   "date": "2026-12-14T19:00:00Z",
-   "etat": "pre",
-   "dom": {
-    "nom": "Ottawa Sénateurs",
-    "abrev": "OTT",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-    "score": null
-   },
-   "ext": {
-    "nom": "Buffalo Sabres",
-    "abrev": "BUF",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-    "score": null
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020532,
-   "date": "2026-12-15T00:00:00Z",
-   "etat": "pre",
-   "dom": {
-    "nom": "Philadelphie Flyers",
-    "abrev": "PHI",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-    "score": null
-   },
-   "ext": {
-    "nom": "Floride Panthers",
-    "abrev": "FLA",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-    "score": null
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020533,
-   "date": "2026-12-15T00:30:00Z",
-   "etat": "pre",
-   "dom": {
-    "nom": "Montréal Canadiens",
-    "abrev": "MTL",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-    "score": null
-   },
-   "ext": {
-    "nom": "Edmonton Oilers",
-    "abrev": "EDM",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-    "score": null
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020534,
-   "date": "2026-12-15T02:00:00Z",
-   "etat": "pre",
-   "dom": {
-    "nom": "Colorado Avalanche",
-    "abrev": "COL",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-    "score": null
-   },
-   "ext": {
-    "nom": "Utah Mammoth",
-    "abrev": "UTA",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-    "score": null
-   },
-   "fin": ""
-  },
-  {
-   "id": 2026020535,
-   "date": "2026-12-15T03:00:00Z",
-   "etat": "pre",
-   "dom": {
-    "nom": "San Jose Sharks",
-    "abrev": "SJS",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "score": null
-   },
-   "ext": {
-    "nom": "Vancouver Canucks",
-    "abrev": "VAN",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "score": null
-   },
-   "fin": ""
-  },
   {
    "id": 2026020536,
    "date": "2026-12-16T00:00:00Z",
@@ -362,6 +272,96 @@
     "score": null
    },
    "fin": ""
+  },
+  {
+   "id": 2026020538,
+   "date": "2026-12-16T00:30:00Z",
+   "etat": "pre",
+   "dom": {
+    "nom": "Detroit Red Wings",
+    "abrev": "DET",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+    "score": null
+   },
+   "ext": {
+    "nom": "Los Angeles Kings",
+    "abrev": "LAK",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "score": null
+   },
+   "fin": ""
+  },
+  {
+   "id": 2026020542,
+   "date": "2026-12-16T01:00:00Z",
+   "etat": "pre",
+   "dom": {
+    "nom": "St. Louis Blues",
+    "abrev": "STL",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+    "score": null
+   },
+   "ext": {
+    "nom": "Winnipeg Jets",
+    "abrev": "WPG",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+    "score": null
+   },
+   "fin": ""
+  },
+  {
+   "id": 2026020543,
+   "date": "2026-12-16T01:00:00Z",
+   "etat": "pre",
+   "dom": {
+    "nom": "Nashville Predators",
+    "abrev": "NSH",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+    "score": null
+   },
+   "ext": {
+    "nom": "Seattle Kraken",
+    "abrev": "SEA",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+    "score": null
+   },
+   "fin": ""
+  },
+  {
+   "id": 2026020544,
+   "date": "2026-12-16T01:00:00Z",
+   "etat": "pre",
+   "dom": {
+    "nom": "Minnesota Wild",
+    "abrev": "MIN",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+    "score": null
+   },
+   "ext": {
+    "nom": "Toronto Maple Leafs",
+    "abrev": "TOR",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+    "score": null
+   },
+   "fin": ""
+  },
+  {
+   "id": 2026020545,
+   "date": "2026-12-16T02:00:00Z",
+   "etat": "pre",
+   "dom": {
+    "nom": "Utah Mammoth",
+    "abrev": "UTA",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "score": null
+   },
+   "ext": {
+    "nom": "New York Islanders",
+    "abrev": "NYI",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+    "score": null
+   },
+   "fin": ""
   }
  ],
  "classement": [
@@ -385,13 +385,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
    "conf": "Western",
    "div": "Pacific",
-   "mj": 35,
+   "mj": 36,
    "v": 24,
-   "d": 7,
+   "d": 8,
    "dp": 4,
    "pts": 52,
-   "bp": 129,
-   "bc": 96
+   "bp": 130,
+   "bc": 100
   },
   {
    "nom": "Devils du New Jersey",
@@ -427,13 +427,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
    "conf": "Eastern",
    "div": "Atlantic",
-   "mj": 35,
+   "mj": 36,
    "v": 22,
    "d": 9,
-   "dp": 4,
-   "pts": 48,
-   "bp": 113,
-   "bc": 93
+   "dp": 5,
+   "pts": 49,
+   "bp": 116,
+   "bc": 97
   },
   {
    "nom": "Golden Knights de Vegas",
@@ -455,13 +455,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
    "conf": "Western",
    "div": "Central",
-   "mj": 32,
+   "mj": 33,
    "v": 20,
    "d": 9,
-   "dp": 3,
-   "pts": 43,
-   "bp": 124,
-   "bc": 88
+   "dp": 4,
+   "pts": 44,
+   "bp": 126,
+   "bc": 91
   },
   {
    "nom": "Panthers de la Floride",
@@ -469,13 +469,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
    "conf": "Eastern",
    "div": "Atlantic",
-   "mj": 33,
+   "mj": 34,
    "v": 20,
    "d": 10,
-   "dp": 3,
-   "pts": 43,
-   "bp": 109,
-   "bc": 93
+   "dp": 4,
+   "pts": 44,
+   "bp": 112,
+   "bc": 97
   },
   {
    "nom": "Stars de Dallas",
@@ -506,6 +506,20 @@
    "bc": 97
   },
   {
+   "nom": "Mammoth de l'Utah",
+   "abrev": "UTA",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+   "conf": "Western",
+   "div": "Central",
+   "mj": 35,
+   "v": 19,
+   "d": 13,
+   "dp": 3,
+   "pts": 41,
+   "bp": 118,
+   "bc": 119
+  },
+  {
    "nom": "Lightning de Tampa Bay",
    "abrev": "TBL",
    "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
@@ -520,32 +534,18 @@
    "bc": 95
   },
   {
-   "nom": "Mammoth de l'Utah",
-   "abrev": "UTA",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-   "conf": "Western",
-   "div": "Central",
-   "mj": 34,
-   "v": 18,
-   "d": 13,
-   "dp": 3,
-   "pts": 39,
-   "bp": 115,
-   "bc": 117
-  },
-  {
    "nom": "Canadiens de Montréal",
    "abrev": "MTL",
    "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
    "conf": "Eastern",
    "div": "Atlantic",
-   "mj": 34,
-   "v": 16,
+   "mj": 35,
+   "v": 17,
    "d": 12,
    "dp": 6,
-   "pts": 38,
-   "bp": 97,
-   "bc": 103
+   "pts": 40,
+   "bp": 101,
+   "bc": 104
   },
   {
    "nom": "Bruins de Boston",
@@ -618,6 +618,20 @@
    "bc": 92
   },
   {
+   "nom": "Sabres de Buffalo",
+   "abrev": "BUF",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+   "conf": "Eastern",
+   "div": "Atlantic",
+   "mj": 33,
+   "v": 15,
+   "d": 13,
+   "dp": 5,
+   "pts": 35,
+   "bp": 104,
+   "bc": 110
+  },
+  {
    "nom": "Ducks d'Anaheim",
    "abrev": "ANA",
    "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
@@ -632,6 +646,20 @@
    "bc": 132
   },
   {
+   "nom": "Sharks de San Jose",
+   "abrev": "SJS",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+   "conf": "Western",
+   "div": "Pacific",
+   "mj": 37,
+   "v": 16,
+   "d": 18,
+   "dp": 3,
+   "pts": 35,
+   "bp": 106,
+   "bc": 142
+  },
+  {
    "nom": "Capitals de Washington",
    "abrev": "WSH",
    "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
@@ -644,34 +672,6 @@
    "pts": 34,
    "bp": 112,
    "bc": 102
-  },
-  {
-   "nom": "Sabres de Buffalo",
-   "abrev": "BUF",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-   "conf": "Eastern",
-   "div": "Atlantic",
-   "mj": 32,
-   "v": 14,
-   "d": 13,
-   "dp": 5,
-   "pts": 33,
-   "bp": 100,
-   "bc": 107
-  },
-  {
-   "nom": "Sharks de San Jose",
-   "abrev": "SJS",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-   "conf": "Western",
-   "div": "Pacific",
-   "mj": 36,
-   "v": 15,
-   "d": 18,
-   "dp": 3,
-   "pts": 33,
-   "bp": 101,
-   "bc": 140
   },
   {
    "nom": "Kraken de Seattle",
@@ -700,6 +700,20 @@
    "pts": 30,
    "bp": 85,
    "bc": 121
+  },
+  {
+   "nom": "Flyers de Philadelphie",
+   "abrev": "PHI",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+   "conf": "Eastern",
+   "div": "Metropolitan",
+   "mj": 35,
+   "v": 12,
+   "d": 17,
+   "dp": 6,
+   "pts": 30,
+   "bp": 92,
+   "bc": 114
   },
   {
    "nom": "Blue Jackets de Columbus",
@@ -758,20 +772,6 @@
    "bc": 114
   },
   {
-   "nom": "Flyers de Philadelphie",
-   "abrev": "PHI",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-   "conf": "Eastern",
-   "div": "Metropolitan",
-   "mj": 34,
-   "v": 11,
-   "d": 17,
-   "dp": 6,
-   "pts": 28,
-   "bp": 88,
-   "bc": 111
-  },
-  {
    "nom": "Blackhawks de Chicago",
    "abrev": "CHI",
    "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
@@ -805,13 +805,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
    "conf": "Western",
    "div": "Pacific",
-   "mj": 35,
+   "mj": 36,
    "v": 7,
-   "d": 26,
+   "d": 27,
    "dp": 2,
    "pts": 16,
-   "bp": 92,
-   "bc": 153
+   "bp": 94,
+   "bc": 158
   }
  ]
 }
