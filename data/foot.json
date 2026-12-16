@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T07:27:10+00:00",
+ "maj": "2026-12-16T03:09:24+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -486,62 +486,6 @@
   "eng": {
    "matchs": [
     {
-     "d": "2026-12-05T12:30:00Z",
-     "dom": "Chelsea",
-     "ext": "Liverpool",
-     "st": "post",
-     "sd": 3,
-     "se": 0
-    },
-    {
-     "d": "2026-12-05T15:00:00Z",
-     "dom": "Leeds United",
-     "ext": "Ipswich Town",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T15:00:00Z",
-     "dom": "Bournemouth",
-     "ext": "Hull City",
-     "st": "post",
-     "sd": 0,
-     "se": 2
-    },
-    {
-     "d": "2026-12-05T15:00:00Z",
-     "dom": "Aston Villa",
-     "ext": "Crystal Palace",
-     "st": "post",
-     "sd": 3,
-     "se": 3
-    },
-    {
-     "d": "2026-12-05T16:35:00Z",
-     "dom": "Man United",
-     "ext": "Coventry City",
-     "st": "post",
-     "sd": 3,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T17:30:00Z",
-     "dom": "Nottingham",
-     "ext": "Brighton Hove",
-     "st": "post",
-     "sd": 0,
-     "se": 0
-    },
-    {
-     "d": "2026-12-05T20:00:00Z",
-     "dom": "Brentford",
-     "ext": "Man City",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
      "d": "2026-12-06T14:00:00Z",
      "dom": "Newcastle",
      "ext": "Sunderland",
@@ -641,7 +585,9 @@
      "d": "2026-12-14T20:00:00Z",
      "dom": "Hull City",
      "ext": "Tottenham",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 0
     },
     {
      "d": "2026-12-19T12:30:00Z",
@@ -912,6 +858,30 @@
      "dom": "Sunderland",
      "ext": "Liverpool",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-06T19:30:00Z",
+     "dom": "Fulham",
+     "ext": "Tottenham",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T19:30:00Z",
+     "dom": "Crystal Palace",
+     "ext": "Chelsea",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T19:30:00Z",
+     "dom": "Ipswich Town",
+     "ext": "Coventry City",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T20:15:00Z",
+     "dom": "Leeds United",
+     "ext": "Man City",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -1100,38 +1070,6 @@
   "esp": {
    "matchs": [
     {
-     "d": "2026-12-05T13:00:00Z",
-     "dom": "Santander",
-     "ext": "Deportivo",
-     "st": "post",
-     "sd": 1,
-     "se": 2
-    },
-    {
-     "d": "2026-12-05T15:15:00Z",
-     "dom": "Rayo Vallecano",
-     "ext": "Levante",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T17:30:00Z",
-     "dom": "Villarreal",
-     "ext": "Real Sociedad",
-     "st": "post",
-     "sd": 3,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T20:00:00Z",
-     "dom": "Barça",
-     "ext": "Celta",
-     "st": "post",
-     "sd": 4,
-     "se": 1
-    },
-    {
      "d": "2026-12-06T13:00:00Z",
      "dom": "Osasuna",
      "ext": "Elche",
@@ -1255,7 +1193,9 @@
      "d": "2026-12-14T20:00:00Z",
      "dom": "Espanyol",
      "ext": "Celta",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 1
     },
     {
      "d": "2026-12-19T13:00:00Z",
@@ -1564,30 +1504,6 @@
   "ita": {
    "matchs": [
     {
-     "d": "2026-12-05T14:00:00Z",
-     "dom": "Monza",
-     "ext": "Como 1907",
-     "st": "post",
-     "sd": 2,
-     "se": 0
-    },
-    {
-     "d": "2026-12-05T17:00:00Z",
-     "dom": "Frosinone",
-     "ext": "Inter",
-     "st": "post",
-     "sd": 4,
-     "se": 4
-    },
-    {
-     "d": "2026-12-05T19:45:00Z",
-     "dom": "Napoli",
-     "ext": "Lecce",
-     "st": "post",
-     "sd": 0,
-     "se": 1
-    },
-    {
      "d": "2026-12-06T11:30:00Z",
      "dom": "Genoa",
      "ext": "Torino",
@@ -1703,13 +1619,17 @@
      "d": "2026-12-14T17:30:00Z",
      "dom": "Atalanta",
      "ext": "Genoa",
-     "st": "pre"
+     "st": "post",
+     "sd": 3,
+     "se": 0
     },
     {
      "d": "2026-12-14T19:45:00Z",
      "dom": "Juventus",
      "ext": "Monza",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 2
     },
     {
      "d": "2026-12-18T17:30:00Z",
@@ -1847,6 +1767,36 @@
      "d": "2027-01-05T19:45:00Z",
      "dom": "Milan",
      "ext": "Fiorentina",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T11:30:00Z",
+     "dom": "Juventus",
+     "ext": "Torino",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T14:00:00Z",
+     "dom": "Frosinone",
+     "ext": "Bologna",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T14:00:00Z",
+     "dom": "Lecce",
+     "ext": "Parma",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T17:00:00Z",
+     "dom": "Atalanta",
+     "ext": "Como 1907",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-06T19:45:00Z",
+     "dom": "Lazio",
+     "ext": "Inter",
      "st": "pre"
     }
    ],
@@ -2035,54 +1985,6 @@
   },
   "ger": {
    "matchs": [
-    {
-     "d": "2026-12-05T14:30:00Z",
-     "dom": "Union Berlin",
-     "ext": "HSV",
-     "st": "post",
-     "sd": 1,
-     "se": 2
-    },
-    {
-     "d": "2026-12-05T14:30:00Z",
-     "dom": "Leverkusen",
-     "ext": "M'gladbach",
-     "st": "post",
-     "sd": 3,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T14:30:00Z",
-     "dom": "RB Leipzig",
-     "ext": "Mainz",
-     "st": "post",
-     "sd": 1,
-     "se": 3
-    },
-    {
-     "d": "2026-12-05T14:30:00Z",
-     "dom": "Freiburg",
-     "ext": "Hoffenheim",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T14:30:00Z",
-     "dom": "Augsburg",
-     "ext": "1. FC Köln",
-     "st": "post",
-     "sd": 2,
-     "se": 0
-    },
-    {
-     "d": "2026-12-05T17:30:00Z",
-     "dom": "Frankfurt",
-     "ext": "Bremen",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
     {
      "d": "2026-12-06T14:30:00Z",
      "dom": "Schalke",
@@ -2393,46 +2295,6 @@
   },
   "fra": {
    "matchs": [
-    {
-     "d": "2026-12-05T16:15:00Z",
-     "dom": "Lille",
-     "ext": "Auxerre",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T19:45:00Z",
-     "dom": "Monaco",
-     "ext": "Angers SCO",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T19:45:00Z",
-     "dom": "RC Lens",
-     "ext": "Le Havre",
-     "st": "post",
-     "sd": 0,
-     "se": 1
-    },
-    {
-     "d": "2026-12-05T19:45:00Z",
-     "dom": "Strasbourg",
-     "ext": "Lorient",
-     "st": "post",
-     "sd": 0,
-     "se": 2
-    },
-    {
-     "d": "2026-12-05T19:45:00Z",
-     "dom": "Paris FC",
-     "ext": "Le Mans",
-     "st": "post",
-     "sd": 0,
-     "se": 0
-    },
     {
      "d": "2026-12-06T14:00:00Z",
      "dom": "Troyes",
