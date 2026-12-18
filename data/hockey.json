@@ -1,6 +1,24 @@
 {
- "maj": "2026-12-18T08:44:40+00:00",
+ "maj": "2026-12-18T23:27:22+00:00",
  "recents": [
+  {
+   "id": 2026020560,
+   "date": "2026-12-18T18:00:00Z",
+   "etat": "post",
+   "dom": {
+    "nom": "Ottawa Sénateurs",
+    "abrev": "OTT",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+    "score": 1
+   },
+   "ext": {
+    "nom": "Chicago Blackhawks",
+    "abrev": "CHI",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+    "score": 5
+   },
+   "fin": ""
+  },
   {
    "id": 2026020558,
    "date": "2026-12-18T02:00:00Z",
@@ -162,45 +180,9 @@
     "score": 4
    },
    "fin": "SO"
-  },
-  {
-   "id": 2026020549,
-   "date": "2026-12-17T02:00:00Z",
-   "etat": "post",
-   "dom": {
-    "nom": "Anaheim Ducks",
-    "abrev": "ANA",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "score": 4
-   },
-   "ext": {
-    "nom": "Vancouver Canucks",
-    "abrev": "VAN",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "score": 2
-   },
-   "fin": ""
   }
  ],
  "avenir": [
-  {
-   "id": 2026020560,
-   "date": "2026-12-18T18:00:00Z",
-   "etat": "pre",
-   "dom": {
-    "nom": "Ottawa Sénateurs",
-    "abrev": "OTT",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-    "score": null
-   },
-   "ext": {
-    "nom": "Chicago Blackhawks",
-    "abrev": "CHI",
-    "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-    "score": null
-   },
-   "fin": ""
-  },
   {
    "id": 2026020561,
    "date": "2026-12-19T00:00:00Z",
@@ -362,6 +344,24 @@
     "score": null
    },
    "fin": ""
+  },
+  {
+   "id": 2026020569,
+   "date": "2026-12-19T20:30:00Z",
+   "etat": "pre",
+   "dom": {
+    "nom": "Edmonton Oilers",
+    "abrev": "EDM",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "score": null
+   },
+   "ext": {
+    "nom": "Utah Mammoth",
+    "abrev": "UTA",
+    "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "score": null
+   },
+   "fin": ""
   }
  ],
  "classement": [
@@ -427,13 +427,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
    "conf": "Eastern",
    "div": "Atlantic",
-   "mj": 36,
+   "mj": 37,
    "v": 22,
-   "d": 9,
+   "d": 10,
    "dp": 5,
    "pts": 49,
-   "bp": 116,
-   "bc": 97
+   "bp": 117,
+   "bc": 102
   },
   {
    "nom": "Avalanche du Colorado",
@@ -791,13 +791,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
    "conf": "Western",
    "div": "Central",
-   "mj": 34,
-   "v": 12,
+   "mj": 35,
+   "v": 13,
    "d": 20,
    "dp": 2,
-   "pts": 26,
-   "bp": 83,
-   "bc": 132
+   "pts": 28,
+   "bp": 88,
+   "bc": 133
   },
   {
    "nom": "Canucks de Vancouver",
