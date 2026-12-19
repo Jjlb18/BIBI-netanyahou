@@ -1,80 +1,8 @@
 {
- "maj": "2026-12-18T23:27:21+00:00",
+ "maj": "2026-12-19T02:36:33+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
-    {
-     "d": "2026-12-08T17:45:00Z",
-     "dom": "Villarreal",
-     "ext": "Sabah FK",
-     "st": "post",
-     "sd": 4,
-     "se": 2
-    },
-    {
-     "d": "2026-12-08T17:45:00Z",
-     "dom": "Viking",
-     "ext": "Feyenoord",
-     "st": "post",
-     "sd": 3,
-     "se": 2
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "Barça",
-     "ext": "Man City",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "Aston Villa",
-     "ext": "PSG",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "Bayern",
-     "ext": "Slavia Praha",
-     "st": "post",
-     "sd": 3,
-     "se": 5
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "Napoli",
-     "ext": "Club Brugge",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "Roma",
-     "ext": "Sporting CP",
-     "st": "post",
-     "sd": 0,
-     "se": 0
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "Man United",
-     "ext": "RB Leipzig",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
-     "d": "2026-12-08T20:00:00Z",
-     "dom": "PAE AEK",
-     "ext": "Galatasaray",
-     "st": "post",
-     "sd": 3,
-     "se": 3
-    },
     {
      "d": "2026-12-09T17:45:00Z",
      "dom": "Real Betis",
@@ -1264,6 +1192,30 @@
      "dom": "Elche",
      "ext": "Getafe",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-09T13:00:00Z",
+     "dom": "Atleti",
+     "ext": "Santander",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T15:15:00Z",
+     "dom": "Deportivo",
+     "ext": "Rayo Vallecano",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T17:30:00Z",
+     "dom": "Valencia",
+     "ext": "Málaga",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T20:00:00Z",
+     "dom": "Real Madrid",
+     "ext": "Levante",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -1714,6 +1666,24 @@
      "dom": "Napoli",
      "ext": "Cagliari",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-09T14:00:00Z",
+     "dom": "Monza",
+     "ext": "Frosinone",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T17:00:00Z",
+     "dom": "Roma",
+     "ext": "Milan",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T19:45:00Z",
+     "dom": "Bologna",
+     "ext": "Genoa",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2033,6 +2003,42 @@
      "d": "2027-01-08T19:30:00Z",
      "dom": "Dortmund",
      "ext": "Mainz",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T14:30:00Z",
+     "dom": "Stuttgart",
+     "ext": "Augsburg",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T14:30:00Z",
+     "dom": "1. FC Köln",
+     "ext": "Freiburg",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T14:30:00Z",
+     "dom": "Frankfurt",
+     "ext": "Schalke",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T14:30:00Z",
+     "dom": "Hoffenheim",
+     "ext": "Elversberg",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T14:30:00Z",
+     "dom": "SC Paderborn",
+     "ext": "RB Leipzig",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-09T17:30:00Z",
+     "dom": "M'gladbach",
+     "ext": "Bayern",
      "st": "pre"
     }
    ],
