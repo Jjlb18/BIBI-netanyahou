@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T18:47:02+00:00",
+ "maj": "2026-12-19T21:49:48+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -497,31 +497,41 @@
      "d": "2026-12-19T12:30:00Z",
      "dom": "Brentford",
      "ext": "Newcastle",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 4
     },
     {
      "d": "2026-12-19T15:00:00Z",
      "dom": "Leeds United",
      "ext": "Fulham",
-     "st": "pre"
+     "st": "post",
+     "sd": 3,
+     "se": 0
     },
     {
      "d": "2026-12-19T15:00:00Z",
      "dom": "Man City",
      "ext": "Hull City",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-19T15:00:00Z",
      "dom": "Bournemouth",
      "ext": "Coventry City",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 1
     },
     {
      "d": "2026-12-19T17:30:00Z",
      "dom": "Liverpool",
      "ext": "Tottenham",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 1
     },
     {
      "d": "2026-12-20T14:00:00Z",
@@ -1071,25 +1081,33 @@
      "d": "2026-12-19T13:00:00Z",
      "dom": "Sevilla FC",
      "ext": "Santander",
-     "st": "pre"
+     "st": "post",
+     "sd": 4,
+     "se": 0
     },
     {
      "d": "2026-12-19T15:15:00Z",
      "dom": "Valencia",
      "ext": "Espanyol",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 2
     },
     {
      "d": "2026-12-19T17:30:00Z",
      "dom": "Osasuna",
      "ext": "Villarreal",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 3
     },
     {
      "d": "2026-12-19T20:00:00Z",
      "dom": "Barça",
      "ext": "Real Sociedad",
-     "st": "pre"
+     "st": "in",
+     "sd": 3,
+     "se": 0
     },
     {
      "d": "2026-12-20T13:00:00Z",
@@ -1222,11 +1240,11 @@
     {
      "r": 1,
      "eq": "Barça",
-     "j": 17,
-     "g": 16,
+     "j": 18,
+     "g": 17,
      "n": 0,
      "p": 1,
-     "pts": 48
+     "pts": 51
     },
     {
      "r": 2,
@@ -1276,10 +1294,10 @@
     {
      "r": 7,
      "eq": "Real Sociedad",
-     "j": 17,
+     "j": 18,
      "g": 8,
      "n": 1,
-     "p": 8,
+     "p": 9,
      "pts": 25
     },
     {
@@ -1503,17 +1521,13 @@
      "d": "2026-12-19T14:00:00Z",
      "dom": "Sassuolo",
      "ext": "Parma",
-     "st": "post",
-     "sd": 4,
-     "se": 1
+     "st": "pre"
     },
     {
      "d": "2026-12-19T17:00:00Z",
      "dom": "Milan",
      "ext": "Como 1907",
-     "st": "in",
-     "sd": 1,
-     "se": 1
+     "st": "pre"
     },
     {
      "d": "2026-12-19T19:45:00Z",
@@ -1721,10 +1735,10 @@
     {
      "r": 4,
      "eq": "Roma",
-     "j": 15,
+     "j": 16,
      "g": 10,
      "n": 3,
-     "p": 2,
+     "p": 3,
      "pts": 33
     },
     {
@@ -1738,7 +1752,7 @@
     },
     {
      "r": 6,
-     "eq": "Frosinone",
+     "eq": "Juventus",
      "j": 16,
      "g": 8,
      "n": 3,
@@ -1747,12 +1761,12 @@
     },
     {
      "r": 7,
-     "eq": "Juventus",
-     "j": 15,
-     "g": 7,
+     "eq": "Frosinone",
+     "j": 16,
+     "g": 8,
      "n": 3,
      "p": 5,
-     "pts": 24
+     "pts": 27
     },
     {
      "r": 8,
@@ -1991,8 +2005,8 @@
      "d": "2026-12-19T17:30:00Z",
      "dom": "RB Leipzig",
      "ext": "Dortmund",
-     "st": "in",
-     "sd": 1,
+     "st": "post",
+     "sd": 2,
      "se": 0
     },
     {
