@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T23:59:32+00:00",
+ "maj": "2026-12-22T05:29:38+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -569,7 +569,9 @@
      "d": "2026-12-21T20:00:00Z",
      "dom": "Chelsea",
      "ext": "Aston Villa",
-     "st": "pre"
+     "st": "post",
+     "sd": 0,
+     "se": 2
     },
     {
      "d": "2026-12-26T12:30:00Z",
@@ -997,14 +999,6 @@
   },
   "esp": {
    "matchs": [
-    {
-     "d": "2026-12-11T20:00:00Z",
-     "dom": "Elche",
-     "ext": "Sevilla FC",
-     "st": "post",
-     "sd": 0,
-     "se": 0
-    },
     {
      "d": "2026-12-12T13:00:00Z",
      "dom": "Levante",
@@ -1463,14 +1457,6 @@
   },
   "ita": {
    "matchs": [
-    {
-     "d": "2026-12-11T19:45:00Z",
-     "dom": "Udinese",
-     "ext": "Frosinone",
-     "st": "post",
-     "sd": 2,
-     "se": 3
-    },
     {
      "d": "2026-12-12T14:00:00Z",
      "dom": "Cagliari",
@@ -1990,14 +1976,6 @@
   "ger": {
    "matchs": [
     {
-     "d": "2026-12-11T19:30:00Z",
-     "dom": "HSV",
-     "ext": "Schalke",
-     "st": "post",
-     "sd": 1,
-     "se": 3
-    },
-    {
      "d": "2026-12-12T14:30:00Z",
      "dom": "SC Paderborn",
      "ext": "Elversberg",
@@ -2186,6 +2164,30 @@
      "dom": "HSV",
      "ext": "Leverkusen",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-12T17:30:00Z",
+     "dom": "RB Leipzig",
+     "ext": "Stuttgart",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-12T19:30:00Z",
+     "dom": "Mainz",
+     "ext": "Hoffenheim",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-12T19:30:00Z",
+     "dom": "Augsburg",
+     "ext": "M'gladbach",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-12T19:30:00Z",
+     "dom": "1. FC Köln",
+     "ext": "Dortmund",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2355,14 +2357,6 @@
   },
   "fra": {
    "matchs": [
-    {
-     "d": "2026-12-11T19:45:00Z",
-     "dom": "Auxerre",
-     "ext": "Toulouse",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
     {
      "d": "2026-12-12T16:15:00Z",
      "dom": "PSG",
