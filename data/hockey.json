@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-22T05:29:38+00:00",
+ "maj": "2026-12-22T12:57:45+00:00",
  "recents": [
   {
    "id": 2026020589,
    "date": "2026-12-22T03:00:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Vegas Golden Knights",
     "abrev": "VGK",
     "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "score": 3
+    "score": 4
    },
    "ext": {
     "nom": "Caroline Hurricanes",
@@ -385,13 +385,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
    "conf": "Eastern",
    "div": "Metropolitan",
-   "mj": 35,
+   "mj": 36,
    "v": 27,
-   "d": 5,
+   "d": 6,
    "dp": 3,
    "pts": 57,
-   "bp": 142,
-   "bc": 73
+   "bp": 143,
+   "bc": 77
   },
   {
    "nom": "Wild du Minnesota",
@@ -455,13 +455,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
    "conf": "Western",
    "div": "Pacific",
-   "mj": 36,
-   "v": 19,
+   "mj": 37,
+   "v": 20,
    "d": 8,
    "dp": 9,
-   "pts": 47,
-   "bp": 124,
-   "bc": 110
+   "pts": 49,
+   "bp": 128,
+   "bc": 111
   },
   {
    "nom": "Panthers de la Floride",
