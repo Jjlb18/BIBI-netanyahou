@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T04:07:11+00:00",
+ "maj": "2026-12-25T02:41:14+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -413,14 +413,6 @@
   },
   "eng": {
    "matchs": [
-    {
-     "d": "2026-12-14T20:00:00Z",
-     "dom": "Hull City",
-     "ext": "Tottenham",
-     "st": "post",
-     "sd": 2,
-     "se": 0
-    },
     {
      "d": "2026-12-19T12:30:00Z",
      "dom": "Brentford",
@@ -928,14 +920,6 @@
   "esp": {
    "matchs": [
     {
-     "d": "2026-12-14T20:00:00Z",
-     "dom": "Espanyol",
-     "ext": "Celta",
-     "st": "post",
-     "sd": 1,
-     "se": 1
-    },
-    {
      "d": "2026-12-19T13:00:00Z",
      "dom": "Sevilla FC",
      "ext": "Santander",
@@ -1322,22 +1306,6 @@
   "ita": {
    "matchs": [
     {
-     "d": "2026-12-14T17:30:00Z",
-     "dom": "Atalanta",
-     "ext": "Genoa",
-     "st": "post",
-     "sd": 3,
-     "se": 0
-    },
-    {
-     "d": "2026-12-14T19:45:00Z",
-     "dom": "Juventus",
-     "ext": "Monza",
-     "st": "post",
-     "sd": 1,
-     "se": 2
-    },
-    {
      "d": "2026-12-18T17:30:00Z",
      "dom": "Frosinone",
      "ext": "Lazio",
@@ -1595,6 +1563,18 @@
      "d": "2027-01-11T19:45:00Z",
      "dom": "Udinese",
      "ext": "Napoli",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-15T17:30:00Z",
+     "dom": "Parma",
+     "ext": "Inter",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-15T19:45:00Z",
+     "dom": "Atalanta",
+     "ext": "Roma",
      "st": "pre"
     }
    ],
@@ -1962,6 +1942,12 @@
      "dom": "Schalke",
      "ext": "Bremen",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-15T19:30:00Z",
+     "dom": "Stuttgart",
+     "ext": "Mainz",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2183,6 +2169,12 @@
      "d": "2027-01-03T19:45:00Z",
      "dom": "RC Lens",
      "ext": "PSG",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-15T19:45:00Z",
+     "dom": "Marseille",
+     "ext": "Lille",
      "st": "pre"
     }
    ],
