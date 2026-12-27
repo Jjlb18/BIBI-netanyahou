@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T22:50:36+00:00",
+ "maj": "2026-12-27T02:08:56+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -787,6 +787,18 @@
      "d": "2027-01-16T17:30:00Z",
      "dom": "Aston Villa",
      "ext": "Man United",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T14:00:00Z",
+     "dom": "Bournemouth",
+     "ext": "Ipswich Town",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T16:30:00Z",
+     "dom": "Tottenham",
+     "ext": "Leeds United",
      "st": "pre"
     }
    ],
@@ -1710,6 +1722,30 @@
      "dom": "Napoli",
      "ext": "Fiorentina",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-17T11:30:00Z",
+     "dom": "Lecce",
+     "ext": "Udinese",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T14:00:00Z",
+     "dom": "Sassuolo",
+     "ext": "Monza",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T17:00:00Z",
+     "dom": "Milan",
+     "ext": "Torino",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T19:45:00Z",
+     "dom": "Juventus",
+     "ext": "Genoa",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2118,6 +2154,18 @@
      "dom": "Frankfurt",
      "ext": "Bayern",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-17T14:30:00Z",
+     "dom": "Bremen",
+     "ext": "Elversberg",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T16:30:00Z",
+     "dom": "Leverkusen",
+     "ext": "Schalke",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2375,6 +2423,24 @@
      "d": "2027-01-16T19:45:00Z",
      "dom": "Strasbourg",
      "ext": "Le Mans",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T14:00:00Z",
+     "dom": "Paris FC",
+     "ext": "Toulouse",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T16:15:00Z",
+     "dom": "Monaco",
+     "ext": "Brest",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T19:45:00Z",
+     "dom": "Olympique Lyon",
+     "ext": "Lorient",
      "st": "pre"
     }
    ],
