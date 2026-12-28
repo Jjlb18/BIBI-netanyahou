@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T04:52:59+00:00",
+ "maj": "2026-12-28T13:49:16+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -553,19 +553,25 @@
      "d": "2026-12-27T14:00:00Z",
      "dom": "Coventry City",
      "ext": "Chelsea",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 3
     },
     {
      "d": "2026-12-27T16:30:00Z",
      "dom": "Man United",
      "ext": "Nottingham",
-     "st": "pre"
+     "st": "post",
+     "sd": 2,
+     "se": 0
     },
     {
      "d": "2026-12-27T19:00:00Z",
      "dom": "Crystal Palace",
      "ext": "Arsenal",
-     "st": "pre"
+     "st": "post",
+     "sd": 1,
+     "se": 1
     },
     {
      "d": "2026-12-29T19:30:00Z",
