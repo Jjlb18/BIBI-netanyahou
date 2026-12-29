@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T13:14:34+00:00",
+ "maj": "2026-12-29T20:50:05+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -559,19 +559,25 @@
      "d": "2026-12-29T19:30:00Z",
      "dom": "Hull City",
      "ext": "Leeds United",
-     "st": "pre"
+     "st": "in",
+     "sd": 0,
+     "se": 3
     },
     {
      "d": "2026-12-29T19:30:00Z",
      "dom": "Tottenham",
      "ext": "Brighton Hove",
-     "st": "pre"
+     "st": "in",
+     "sd": 1,
+     "se": 1
     },
     {
      "d": "2026-12-29T20:15:00Z",
      "dom": "Everton",
      "ext": "Man City",
-     "st": "pre"
+     "st": "in",
+     "sd": 0,
+     "se": 0
     },
     {
      "d": "2026-12-30T19:30:00Z",
@@ -809,23 +815,32 @@
     {
      "r": 2,
      "eq": "Man City",
-     "j": 17,
+     "j": 18,
      "g": 10,
-     "n": 4,
+     "n": 5,
      "p": 3,
-     "pts": 34
+     "pts": 35
     },
     {
      "r": 3,
      "eq": "Brighton Hove",
-     "j": 17,
+     "j": 18,
      "g": 10,
-     "n": 3,
+     "n": 4,
      "p": 4,
-     "pts": 33
+     "pts": 34
     },
     {
      "r": 4,
+     "eq": "Leeds United",
+     "j": 18,
+     "g": 8,
+     "n": 6,
+     "p": 4,
+     "pts": 30
+    },
+    {
+     "r": 5,
      "eq": "Liverpool",
      "j": 17,
      "g": 8,
@@ -834,22 +849,13 @@
      "pts": 30
     },
     {
-     "r": 5,
+     "r": 6,
      "eq": "Aston Villa",
      "j": 17,
      "g": 7,
      "n": 7,
      "p": 3,
      "pts": 28
-    },
-    {
-     "r": 6,
-     "eq": "Leeds United",
-     "j": 17,
-     "g": 7,
-     "n": 6,
-     "p": 4,
-     "pts": 27
     },
     {
      "r": 7,
@@ -871,15 +877,6 @@
     },
     {
      "r": 9,
-     "eq": "Hull City",
-     "j": 17,
-     "g": 6,
-     "n": 7,
-     "p": 4,
-     "pts": 25
-    },
-    {
-     "r": 10,
      "eq": "Newcastle",
      "j": 17,
      "g": 7,
@@ -888,13 +885,22 @@
      "pts": 25
     },
     {
+     "r": 10,
+     "eq": "Hull City",
+     "j": 18,
+     "g": 6,
+     "n": 7,
+     "p": 5,
+     "pts": 25
+    },
+    {
      "r": 11,
      "eq": "Tottenham",
-     "j": 17,
+     "j": 18,
      "g": 6,
-     "n": 5,
+     "n": 6,
      "p": 6,
-     "pts": 23
+     "pts": 24
     },
     {
      "r": 12,
@@ -907,16 +913,16 @@
     },
     {
      "r": 13,
-     "eq": "Nottingham",
-     "j": 17,
+     "eq": "Everton",
+     "j": 18,
      "g": 4,
-     "n": 6,
+     "n": 7,
      "p": 7,
-     "pts": 18
+     "pts": 19
     },
     {
      "r": 14,
-     "eq": "Everton",
+     "eq": "Nottingham",
      "j": 17,
      "g": 4,
      "n": 6,
@@ -1182,63 +1188,63 @@
      "st": "pre"
     },
     {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Málaga",
-     "ext": "Real Madrid",
-     "st": "pre"
-    },
-    {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Barça",
-     "ext": "Elche",
-     "st": "pre"
-    },
-    {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Villarreal",
-     "ext": "Alavés",
-     "st": "pre"
-    },
-    {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Santander",
-     "ext": "Osasuna",
-     "st": "pre"
-    },
-    {
-     "d": "2027-01-17T00:00:00Z",
+     "d": "2027-01-15T20:00:00Z",
      "dom": "Levante",
      "ext": "Espanyol",
      "st": "pre"
     },
     {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Celta",
-     "ext": "Valencia",
+     "d": "2027-01-16T13:00:00Z",
+     "dom": "Villarreal",
+     "ext": "Alavés",
      "st": "pre"
     },
     {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Getafe",
-     "ext": "Athletic",
+     "d": "2027-01-16T15:15:00Z",
+     "dom": "Atleti",
+     "ext": "Real Sociedad",
      "st": "pre"
     },
     {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Rayo Vallecano",
-     "ext": "Sevilla FC",
-     "st": "pre"
-    },
-    {
-     "d": "2027-01-17T00:00:00Z",
+     "d": "2027-01-16T17:30:00Z",
      "dom": "Real Betis",
      "ext": "Deportivo",
      "st": "pre"
     },
     {
-     "d": "2027-01-17T00:00:00Z",
-     "dom": "Atleti",
-     "ext": "Real Sociedad",
+     "d": "2027-01-16T20:00:00Z",
+     "dom": "Málaga",
+     "ext": "Real Madrid",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T13:00:00Z",
+     "dom": "Getafe",
+     "ext": "Athletic",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T15:15:00Z",
+     "dom": "Barça",
+     "ext": "Elche",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T17:30:00Z",
+     "dom": "Rayo Vallecano",
+     "ext": "Sevilla FC",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-17T20:00:00Z",
+     "dom": "Celta",
+     "ext": "Valencia",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-18T20:00:00Z",
+     "dom": "Santander",
+     "ext": "Osasuna",
      "st": "pre"
     }
    ],
