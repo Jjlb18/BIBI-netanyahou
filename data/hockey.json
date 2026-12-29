@@ -1,10 +1,10 @@
 {
- "maj": "2026-12-29T04:55:11+00:00",
+ "maj": "2026-12-29T13:14:34+00:00",
  "recents": [
   {
    "id": 2026020625,
    "date": "2026-12-29T02:30:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Vancouver Canucks",
     "abrev": "VAN",
@@ -15,7 +15,7 @@
     "nom": "Los Angeles Kings",
     "abrev": "LAK",
     "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-    "score": 2
+    "score": 3
    },
    "fin": ""
   },
@@ -702,6 +702,20 @@
    "bc": 133
   },
   {
+   "nom": "Kings de Los Angeles",
+   "abrev": "LAK",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+   "conf": "Western",
+   "div": "Pacific",
+   "mj": 37,
+   "v": 17,
+   "d": 17,
+   "dp": 3,
+   "pts": 37,
+   "bp": 117,
+   "bc": 119
+  },
+  {
    "nom": "Flyers de Philadelphie",
    "abrev": "PHI",
    "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
@@ -714,20 +728,6 @@
    "pts": 37,
    "bp": 109,
    "bc": 126
-  },
-  {
-   "nom": "Kings de Los Angeles",
-   "abrev": "LAK",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-   "conf": "Western",
-   "div": "Pacific",
-   "mj": 36,
-   "v": 16,
-   "d": 17,
-   "dp": 3,
-   "pts": 35,
-   "bp": 114,
-   "bc": 117
   },
   {
    "nom": "Red Wings de Detroit",
@@ -805,13 +805,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
    "conf": "Western",
    "div": "Pacific",
-   "mj": 40,
+   "mj": 41,
    "v": 8,
-   "d": 30,
+   "d": 31,
    "dp": 2,
    "pts": 18,
-   "bp": 103,
-   "bc": 167
+   "bp": 105,
+   "bc": 170
   }
  ]
 }
