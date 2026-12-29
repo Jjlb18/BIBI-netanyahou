@@ -1,79 +1,61 @@
 {
- "maj": "2026-12-28T13:49:16+00:00",
+ "maj": "2026-12-29T04:55:11+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
     {
-     "d": "2026-12-09T17:45:00Z",
-     "dom": "Real Betis",
-     "ext": "Como 1907",
-     "st": "post",
-     "sd": 0,
-     "se": 0
-    },
-    {
-     "d": "2026-12-09T17:45:00Z",
-     "dom": "Sl. Bratislava",
-     "ext": "Shaktar",
-     "st": "post",
-     "sd": 0,
-     "se": 3
-    },
-    {
-     "d": "2026-12-09T20:00:00Z",
-     "dom": "Arsenal",
-     "ext": "Real Madrid",
-     "st": "post",
-     "sd": 2,
-     "se": 4
-    },
-    {
-     "d": "2026-12-09T20:00:00Z",
-     "dom": "Dortmund",
-     "ext": "Inter",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
-    {
-     "d": "2026-12-09T20:00:00Z",
-     "dom": "PSV",
+     "d": "2027-01-19T17:45:00Z",
+     "dom": "Bodø/Glimt",
      "ext": "Atleti",
-     "st": "post",
-     "sd": 1,
-     "se": 1
+     "st": "pre"
     },
     {
-     "d": "2026-12-09T20:00:00Z",
-     "dom": "Liverpool",
-     "ext": "Porto",
-     "st": "post",
-     "sd": 1,
-     "se": 2
+     "d": "2027-01-19T17:45:00Z",
+     "dom": "Galatasaray",
+     "ext": "Feyenoord",
+     "st": "pre"
     },
     {
-     "d": "2026-12-09T20:00:00Z",
-     "dom": "RC Lens",
-     "ext": "Bodø/Glimt",
-     "st": "post",
-     "sd": 4,
-     "se": 0
+     "d": "2027-01-19T20:00:00Z",
+     "dom": "Real Madrid",
+     "ext": "LASK",
+     "st": "pre"
     },
     {
-     "d": "2026-12-09T20:00:00Z",
-     "dom": "LASK",
-     "ext": "Fenerbahçe",
-     "st": "post",
-     "sd": 2,
-     "se": 2
+     "d": "2027-01-19T20:00:00Z",
+     "dom": "Inter",
+     "ext": "Liverpool",
+     "st": "pre"
     },
     {
-     "d": "2026-12-09T20:00:00Z",
+     "d": "2027-01-19T20:00:00Z",
      "dom": "Stuttgart",
-     "ext": "Lille",
-     "st": "post",
-     "sd": 0,
-     "se": 1
+     "ext": "Club Brugge",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-19T20:00:00Z",
+     "dom": "Aston Villa",
+     "ext": "Dortmund",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-19T20:00:00Z",
+     "dom": "PAE AEK",
+     "ext": "Roma",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-19T20:00:00Z",
+     "dom": "Porto",
+     "ext": "Slavia Praha",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-19T20:00:00Z",
+     "dom": "Lille",
+     "ext": "Sl. Bratislava",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -1445,22 +1427,6 @@
   },
   "ita": {
    "matchs": [
-    {
-     "d": "2026-12-18T17:30:00Z",
-     "dom": "Frosinone",
-     "ext": "Lazio",
-     "st": "post",
-     "sd": 2,
-     "se": 6
-    },
-    {
-     "d": "2026-12-18T19:45:00Z",
-     "dom": "Lecce",
-     "ext": "Inter",
-     "st": "post",
-     "sd": 1,
-     "se": 5
-    },
     {
      "d": "2026-12-19T14:00:00Z",
      "dom": "Sassuolo",
