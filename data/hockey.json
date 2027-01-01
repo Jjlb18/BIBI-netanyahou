@@ -1,10 +1,10 @@
 {
- "maj": "2027-01-01T04:01:58+00:00",
+ "maj": "2027-01-01T12:19:44+00:00",
  "recents": [
   {
    "id": 2026020649,
    "date": "2027-01-01T02:00:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Dallas Stars",
     "abrev": "DAL",
@@ -15,7 +15,7 @@
     "nom": "New York Rangers",
     "abrev": "NYR",
     "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-    "score": 3
+    "score": 5
    },
    "fin": ""
   },
@@ -539,13 +539,27 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
    "conf": "Western",
    "div": "Central",
-   "mj": 38,
+   "mj": 39,
    "v": 22,
-   "d": 13,
+   "d": 14,
    "dp": 3,
    "pts": 47,
-   "bp": 117,
-   "bc": 105
+   "bp": 121,
+   "bc": 110
+  },
+  {
+   "nom": "Rangers de New York",
+   "abrev": "NYR",
+   "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+   "conf": "Eastern",
+   "div": "Metropolitan",
+   "mj": 41,
+   "v": 22,
+   "d": 16,
+   "dp": 3,
+   "pts": 47,
+   "bp": 120,
+   "bc": 129
   },
   {
    "nom": "Capitals de Washington",
@@ -588,20 +602,6 @@
    "pts": 46,
    "bp": 123,
    "bc": 130
-  },
-  {
-   "nom": "Rangers de New York",
-   "abrev": "NYR",
-   "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-   "conf": "Eastern",
-   "div": "Metropolitan",
-   "mj": 40,
-   "v": 21,
-   "d": 16,
-   "dp": 3,
-   "pts": 45,
-   "bp": 115,
-   "bc": 125
   },
   {
    "nom": "Islanders de New York",
