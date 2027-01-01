@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T03:01:52+00:00",
+ "maj": "2027-01-01T04:01:58+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -449,14 +449,6 @@
   },
   "eng": {
    "matchs": [
-    {
-     "d": "2026-12-21T20:00:00Z",
-     "dom": "Chelsea",
-     "ext": "Aston Villa",
-     "st": "post",
-     "sd": 0,
-     "se": 2
-    },
     {
      "d": "2026-12-26T12:30:00Z",
      "dom": "Aston Villa",
@@ -983,14 +975,6 @@
   },
   "esp": {
    "matchs": [
-    {
-     "d": "2026-12-21T20:00:00Z",
-     "dom": "Athletic",
-     "ext": "Real Betis",
-     "st": "post",
-     "sd": 2,
-     "se": 1
-    },
     {
      "d": "2027-01-02T13:00:00Z",
      "dom": "Rayo Vallecano",
@@ -1596,6 +1580,12 @@
      "dom": "Venezia FC",
      "ext": "Frosinone",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-22T19:45:00Z",
+     "dom": "Bologna",
+     "ext": "Atalanta",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -1944,6 +1934,12 @@
      "dom": "Leverkusen",
      "ext": "Schalke",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-22T19:30:00Z",
+     "dom": "Bremen",
+     "ext": "Freiburg",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2219,6 +2215,12 @@
      "d": "2027-01-17T19:45:00Z",
      "dom": "Olympique Lyon",
      "ext": "Lorient",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-22T19:45:00Z",
+     "dom": "Troyes",
+     "ext": "Monaco",
      "st": "pre"
     }
    ],
