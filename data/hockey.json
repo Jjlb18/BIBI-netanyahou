@@ -1,10 +1,10 @@
 {
- "maj": "2027-01-02T01:06:41+00:00",
+ "maj": "2027-01-02T07:47:41+00:00",
  "recents": [
   {
    "id": 2026020654,
    "date": "2027-01-01T23:00:00Z",
-   "etat": "in",
+   "etat": "post",
    "dom": {
     "nom": "Pittsburgh Penguins",
     "abrev": "PIT",
@@ -15,7 +15,7 @@
     "nom": "Minnesota Wild",
     "abrev": "MIN",
     "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-    "score": 3
+    "score": 5
    },
    "fin": ""
   },
@@ -399,13 +399,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
    "conf": "Western",
    "div": "Central",
-   "mj": 41,
-   "v": 25,
+   "mj": 42,
+   "v": 26,
    "d": 9,
    "dp": 7,
-   "pts": 57,
-   "bp": 141,
-   "bc": 113
+   "pts": 59,
+   "bp": 146,
+   "bc": 115
   },
   {
    "nom": "Sénateurs d'Ottawa",
@@ -763,13 +763,13 @@
    "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
    "conf": "Eastern",
    "div": "Metropolitan",
-   "mj": 40,
+   "mj": 41,
    "v": 15,
-   "d": 22,
+   "d": 23,
    "dp": 3,
    "pts": 33,
-   "bp": 124,
-   "bc": 148
+   "bp": 126,
+   "bc": 153
   },
   {
    "nom": "Maple Leafs de Toronto",
