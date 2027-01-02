@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T04:01:58+00:00",
+ "maj": "2027-01-02T01:06:41+00:00",
  "competitions": {
   "ucl": {
    "matchs": [
@@ -788,6 +788,30 @@
      "dom": "Brentford",
      "ext": "Brighton Hove",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-23T15:00:00Z",
+     "dom": "Ipswich Town",
+     "ext": "Hull City",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T15:00:00Z",
+     "dom": "Fulham",
+     "ext": "Aston Villa",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T17:30:00Z",
+     "dom": "Arsenal",
+     "ext": "Newcastle",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T20:00:00Z",
+     "dom": "Brighton Hove",
+     "ext": "Man City",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -820,21 +844,21 @@
     },
     {
      "r": 4,
+     "eq": "Leeds United",
+     "j": 19,
+     "g": 9,
+     "n": 6,
+     "p": 4,
+     "pts": 33
+    },
+    {
+     "r": 5,
      "eq": "Liverpool",
      "j": 18,
      "g": 9,
      "n": 6,
      "p": 3,
      "pts": 33
-    },
-    {
-     "r": 5,
-     "eq": "Leeds United",
-     "j": 18,
-     "g": 8,
-     "n": 6,
-     "p": 4,
-     "pts": 30
     },
     {
      "r": 6,
@@ -911,10 +935,10 @@
     {
      "r": 14,
      "eq": "Everton",
-     "j": 18,
+     "j": 19,
      "g": 4,
      "n": 7,
-     "p": 7,
+     "p": 8,
      "pts": 19
     },
     {
@@ -1153,6 +1177,66 @@
      "d": "2027-01-18T20:00:00Z",
      "dom": "Santander",
      "ext": "Osasuna",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Real Madrid",
+     "ext": "Real Betis",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Getafe",
+     "ext": "Osasuna",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Valencia",
+     "ext": "Sevilla FC",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Elche",
+     "ext": "Rayo Vallecano",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Alavés",
+     "ext": "Barça",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Real Sociedad",
+     "ext": "Málaga",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Santander",
+     "ext": "Celta",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Athletic",
+     "ext": "Levante",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Espanyol",
+     "ext": "Villarreal",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-24T00:00:00Z",
+     "dom": "Deportivo",
+     "ext": "Atleti",
      "st": "pre"
     }
    ],
@@ -1586,6 +1670,30 @@
      "dom": "Bologna",
      "ext": "Atalanta",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-23T14:00:00Z",
+     "dom": "Lecce",
+     "ext": "Torino",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T14:00:00Z",
+     "dom": "Fiorentina",
+     "ext": "Sassuolo",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T17:00:00Z",
+     "dom": "Inter",
+     "ext": "Venezia FC",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T19:45:00Z",
+     "dom": "Roma",
+     "ext": "Udinese",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -1940,6 +2048,36 @@
      "dom": "Bremen",
      "ext": "Freiburg",
      "st": "pre"
+    },
+    {
+     "d": "2027-01-23T14:30:00Z",
+     "dom": "SC Paderborn",
+     "ext": "Mainz",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T14:30:00Z",
+     "dom": "Schalke",
+     "ext": "Augsburg",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T14:30:00Z",
+     "dom": "Stuttgart",
+     "ext": "Bayern",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T14:30:00Z",
+     "dom": "M'gladbach",
+     "ext": "RB Leipzig",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T17:30:00Z",
+     "dom": "HSV",
+     "ext": "Dortmund",
+     "st": "pre"
     }
    ],
    "classement": [
@@ -2221,6 +2359,36 @@
      "d": "2027-01-22T19:45:00Z",
      "dom": "Troyes",
      "ext": "Monaco",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T16:15:00Z",
+     "dom": "Lille",
+     "ext": "Paris FC",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T19:45:00Z",
+     "dom": "RC Lens",
+     "ext": "Brest",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T19:45:00Z",
+     "dom": "PSG",
+     "ext": "Auxerre",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T19:45:00Z",
+     "dom": "Le Mans",
+     "ext": "Angers SCO",
+     "st": "pre"
+    },
+    {
+     "d": "2027-01-23T19:45:00Z",
+     "dom": "Toulouse",
+     "ext": "Nice",
      "st": "pre"
     }
    ],
